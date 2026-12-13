@@ -10,6 +10,8 @@ exec(open("siso_11bs9.py").read())
 #import pygame as pg
 #from pygame.locals import *
 import sys
+import os
+import pickle
 #import random
 #import numpy as np
 
@@ -319,7 +321,200 @@ class oez():
         o.i_i = o.oaz.uiaa(o.s_i)
         o.i_u = o.oaz.uiaa(o.s_u)
         return o.s_u
-    
+#------------------------------------
+class bavhaL:
+    so25="abcdefghijkLmnopqrsTtuvxz"
+    def __init__(o, moL="ozazL", so="abcdefghijkLmnopqrsTtuvxz"):
+        o.moL = moL
+        o.so = so
+        o.oaTa = oa(si=o.moL, so=o.so)
+        o.ia = o.oaTa.uiaa(o.moL)
+
+    def __str__(o):
+        return f"{o.moL}:{o.ia}"
+#-------------------------------------
+class hoLenia:
+    so25="abcdefghijkLmnopqrsTtuvxz"
+    def __init__(o, LimoL=[]):
+        o.LimoL = LimoL
+        i0 = 0
+        o.iLen = len(LimoL)
+        o.LibavhaL = []
+        
+        while i0 < o.iLen:
+            bavhaL_ = bavhaL(o.LimoL[i0], hoLenia.so25)
+            o.LibavhaL.append(bavhaL_)
+            i0 += 1
+#-----------------------------
+class osTa:
+    # 11caw_4y2:0zazL:vvs:::
+    Luza = [] # hazani saTana
+    def __init__(o, ocTa_neha="ocTa_kiuaiki.pkl", 
+                 omoL_fofimne="fofimne_kiuaiTi.py",
+                 ocTa_so="aeiuo"):
+        o.sai = "saTan uamu kut"
+        o.ocTa_so = ocTa_so
+        o.ocTa = oc(so=o.ocTa_so)
+        o.ocka = oc()
+        o.ocTa_neha = ocTa_neha
+        o.omoL_fofimne = omoL_fofimne
+        try:
+            open(o.ocTa_neha)
+        except:
+            pickle.dump(o.ocTa, open(o.ocTa_neha, "wb"))
+
+    def oife_ocTa(o, ocTa_so="aeiuo"):
+        o.ocTa_so = ocTa_so
+        o.ocTa = oc(so=o.ocTa_so)
+        pickle.dump(o.ocTa, open(o.ocTa_neha, "wb"))
+
+    def ua_kiuaipa(o):
+        o.hoLenia_ka = hoLenia(sys.argv[1:])
+        for bavhaL_ in o.hoLenia_ka.LibavhaL:
+            print(bavhaL_)
+
+    def uxuozmona(o, omoL="oxuozmon_kiuaiTi.txt"):
+        # journal
+        fuamoL = open(omoL, 'a')
+        print("_x tuijudu")
+        sia = input(":--> ")
+        while sia != "_x":
+            fuamoL.write(f"{sia}\n")
+            sia = input(":--> ")
+        fuamoL.close()
+
+    def uvima(o, omoL="ua_kiuaiTi.py"):
+        # run
+        fuamoL = open(omoL, 'w')
+        print("_x tuijudu")
+        sia = input(":--> ")
+        while sia != '_x':
+            fuamoL.write(f"{sia}\n")
+            sia = input(":--> ")
+        fuamoL.close()
+        try:
+            exec(open(omoL).read())
+        except:
+            print("emuLzoneTmo omuLbit")
+
+    def ufofimnea(o):
+        #shell
+        print("_x tuijudu")
+        sia = input("sia:--> ")
+        o.ocTa = pickle.load(open(o.ocTa_neha, "rb"))
+        o.ocka = pickle.load(open(o.ocTa_neha, "rb"))
+        
+        while sia != "_x":
+            #--------------------
+            if sia == "boLzbub":
+                o.boLzbub()
+            if sia == "saTana":
+                usaTana()
+            #--------------------
+            fuamoL = open(o.omoL_fofimne, "w")
+            sib = input("sib:--> ")
+            while sib != "":
+                fuamoL.write(f"{sib}\n")
+                sib = input("sib:--> ")
+            fuamoL.close()
+            try:
+                exec(open(o.omoL_fofimne).read())
+            except:
+                print("emuLzoneTmo omuLbit")
+            print("_x tuijudu")
+            #--------------------------
+            sia = input("sia:--> ")
+            #--------------------------
+        try:
+            pickle.dump(o.ocTa, open(o.ocTa_neha, "wb"))
+        except:
+            print("pickle izvuv")
+            pickle.dump(o.ocka, open(o.ocTa_neha, "wb"))
+         
+    def boLzbub(o):
+        print("eLe uamu da bumdus\n")
+    #----------------
+        print("ezfr")
+        cez = input("cez: ")
+        if cez == "e":
+            print(f"{oez.so26}")
+        if cez in "zfr":
+            print(f"{oez.so25}")
+        s_i = input("s_i: ")
+    #----------------
+        o.oezTa = oez(cez=cez, s_i=s_i)
+        (f"{o.oezTa.s_i}:{o.oezTa.i_i}")
+        print(f"{o.oezTa.s_u}:{o.oezTa.i_u}")
+#-----------------------------
+def usaTana():
+    #----
+    daaka = {}
+    fiaT = open("Lisa_Lisb_Lofdiz_11cah.txt")
+    LifiaT = fiaT.readlines()
+    LifiaT = [s_.strip() for s_ in LifiaT]
+    fiaT.close()
+    for sa_ in LifiaT:
+        L_ = sa_.split(':')
+        daaka[L_[1]] = L_[0]
+    #----
+    print("onoTaashera etmesaTan")
+    print(ob.sopapi)
+    oaTa = oa(si=input("oaTa.si: "))
+    #---
+    if oaTa.si == "":
+        oaTa.si = "ozazL"
+    if oaTa.si[0] in "0123456789":
+        oaTa.ia = int(oaTa.si)
+        oaTa.si = oaTa.usia(oaTa.ia)
+    #---
+    oaTa.uiaa(oaTa.si)
+    oaTo = oa(si=input("oaTo.si: "))
+    if oaTo.si == "":
+        oaTo.si = "adniboL"
+    #---
+    if oaTo.si[0] in "0123456789":
+        oaTo.ia = int(oaTo.si)
+        oaTo.si = oaTo.usia(oaTo.ia)
+    #---
+    oaTo.uiaa(oaTo.si)
+    iTr = int(input("iTr: "))
+    if iTr < 3:
+        iTr = 3
+    obTa = ob(oaTa, oaTo, iTr)
+    #----
+    fia = open("adaLao_sunisamgu.txt", "r")
+    Lisa = fia.readlines()
+    fia.close()
+    #----
+    Lisa = [s_.rstrip() for s_ in Lisa]
+    Luza = []
+    daaT = {}
+    for sa in Lisa:
+        L_ = sa.split(':')
+        daaT[L_[0]] = L_[1]
+    #---
+    obTa.uzavTua()
+    print(f"{oaTa.si}:{oaTa.ia}")
+    print(f"{oaTo.si}:{oaTo.ia}")
+    print(f"{obTa.zavTu}\n")
+    i0 = 0
+    while i0 < obTa.iTr - 2:
+        s_z = obTa.zavTu[i0:i0+3]
+        Luza.append(daaT[s_z])
+        i0 += 1
+    i1 = 0
+    iLen_z = len(Luza)
+    fuab = open("zavTu_Tezemamo.txt", "w")
+    osTa.Luza = []
+    while i1 < iLen_z:
+        if Luza[i1] in daaka:
+            print(f"{Luza[i1]}:{daaka[Luza[i1]]} ")
+            fuab.write(f"{Luza[i1]}:{daaka[Luza[i1]]}\n")
+            osTa.Luza.append(f"{Luza[i1]}:{daaka[Luza[i1]]}")
+        else:
+            print(f"{Luza[i1]} ")
+        i1 += 1
+    fuab.close()
 #-----------------------------
 def ua_kixc_pa():
     
