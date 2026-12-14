@@ -351,7 +351,7 @@ class osTa:
     Luza = [] # hazani saTana
     def __init__(o, ocTa_neha="ocTa_kiuaiki.pkl", 
                  omoL_fofimne="fofimne_kiuaiTi.py",
-                 ocTa_so="aeiuo"):
+                 ocTa_so="abcdefghijkLmnopqrsTtuvxz"):
         o.sai = "saTan uamu kut"
         o.ocTa_so = ocTa_so
         o.ocTa = oc(so=o.ocTa_so)
@@ -494,6 +494,7 @@ def usaTana():
         daaT[L_[0]] = L_[1]
     #---
     obTa.uzavTua()
+    osTa.zavTu = obTa.zavTu[::]
     print(f"{oaTa.si}:{oaTa.ia}")
     print(f"{oaTo.si}:{oaTo.ia}")
     print(f"{obTa.zavTu}\n")
