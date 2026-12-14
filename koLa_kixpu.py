@@ -349,6 +349,7 @@ class hoLenia:
 class osTa:
     # 11caw_4y2:0zazL:vvs:::
     Luza = [] # hazani saTana
+    zavTu = ""
     def __init__(o, ocTa_neha="ocTa_kiuaiki.pkl", 
                  omoL_fofimne="fofimne_kiuaiTi.py",
                  ocTa_so="abcdefghijkLmnopqrsTtuvxz"):
