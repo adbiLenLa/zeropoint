@@ -241,6 +241,7 @@ class Lodpipa:
     
 #---------------------------
 class futopipa:
+    Liod = []
     def __init__(o):
         pass
 
@@ -251,11 +252,13 @@ class futopipa:
         Lodpipaka.uefoshemia()
         #------------
         Lui = [0,0,0]
+        futopipa.Liod = []
         while len(LodpipaTa.Loda) > 0:
             oda = LodpipaTa.Loda.pop()
             odb = Lodpipaka.Loda.pop()
             #-------
             print(f"{oda.cb}{oda.ca}:{odb.cb}{odb.ca}")
+            futopipa.Liod.append(f"{oda.cb}{oda.ca}:{odb.cb}{odb.ca}")
             #-------
             if oda.ia > odb.ia:
                 Lui[0] += 1
