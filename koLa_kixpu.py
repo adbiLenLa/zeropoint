@@ -411,6 +411,9 @@ class osTa:
                 o.boLzbub()
             if sia == "saTana":
                 usaTana()
+            if sia == "futo":
+                futopipaTa = futopipa()
+                futopipaTa.ua()
             #--------------------
             fuamoL = open(o.omoL_fofimne, "w")
             sib = input("sib:--> ")
