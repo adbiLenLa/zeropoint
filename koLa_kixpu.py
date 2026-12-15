@@ -243,15 +243,15 @@ class Lodpipa:
 class futopipa:
     Liod = []
     iTr = 1296
-    def __init__(o, iTr=1296):
-        o.iTr = iTr
-        futopipa.iTr = o.iTr
+    def __init__(o):
+        
+        
         pass
 
     def ua(o):
-        LodpipaTa = Lodpipa(iboL=1, iTr=o.iTr)
+        LodpipaTa = Lodpipa(iboL=1, iTr=futopipa.iTr)
         LodpipaTa.uefoshemia()
-        Lodpipaka = Lodpipa(iboL=1, iTr=o.iTr)
+        Lodpipaka = Lodpipa(iboL=1, iTr=futopipa.iTr)
         Lodpipaka.uefoshemia()
         #------------
         Lui = [0,0,0]
